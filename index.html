@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>G. HARIHARAN | Student Portfolio</title>
+
+  <style>
+
+    /* ===== Global Styling ===== */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: Arial, sans-serif; background: #f4f4f9; color: #333; }
+
+    header { background: #6200ea; color: #fff; padding: 20px; text-align: center; }
+
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 50px; text-align: center; }
+
+    
+
+    /* ===== About Section ===== */
+
+    #about img {
+
+      width: 150px; height: 150px; border-radius: 50%;
+
+      border: 3px solid #6200ea; margin-bottom: 15px;
+
+    }
+
+    #about h2 { margin: 10px 0; }
+
+    
+
+    /* ===== Skills ===== */
+
+    #skills ul { list-style: none; margin-top: 20px; }
+
+    #skills li {
+
+      display: inline-block; margin: 10px; padding: 10px 20px;
+
+      background: #6200ea; color: white; border-radius: 20px;
+
+    }
+
+    
+
+    /* ===== Projects ===== */
+
+    .project {
+
+      border: 1px solid #ccc; border-radius: 10px;
+
+      padding: 20px; margin: 20px auto; max-width: 500px;
+
+      background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+    }
+
+    
+
+    /* ===== Contact ===== */
+
+    #contact a { color: #6200ea; text-decoration: none; }
+
+    #contact a:hover { text-decoration: underline; }
+
+    
+
+    /* ===== Footer ===== */
+
+    footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+
+    
+
+    /* ===== Animation ===== */
+
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 1s; }
+
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== Header ===== -->
+
+  <header>
+
+    <h1>G. HARIHARAN</h1>
+
+    <p>Student | software development </p>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- ===== About ===== -->
+
+  <section id="about" class="fade-in">
+
+    <img src="https://i.postimg.cc/d1WvFknF/IMG-20240821-WA0001.jpg alt="G. HARIHARAN">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I am <b>G. HARIHARAN</b>,A software developer designs, builds, tests, and maintains software applications and systems by writing and debugging code in programming languages. They collaborate with clients and other professionals to understand user needs, ensure software functionality, and oversee the entire development process, from initial design through deployment and ongoing maintenance. This work spans diverse areas, including everything from mobile apps and web platforms to operating systems and specialized software used in various industries. 
+
+Key Responsibilities  </p>
+
+  </section>
+
+  <!-- ===== Skills ===== -->
+
+  <section id="skills" class="fade-in">
+
+    <h2>My Skills</h2>
+
+    <ul>
+
+      <li>HTML & CSS</li>
+
+      <li>JavaScript</li>
+
+      <li>Python</li>
+
+      <li>C Programming</li>
+
+      <li>Problem Solving</li>
+
+    </ul>
+
+  </section>
+
+  <!-- ===== Projects ===== -->
+
+  <section id="projects" class="fade-in">
+
+    <h2>My Projects</h2>
+
+    <div class="project">
+
+       <img src="https://postimage.me/images/2025/09/05/download.jpeg" alt="" height="150" width="250">
+
+                                           <img src="https://postimage.me/images/2025/09/05/download-1.jpeg" alt="" height="150" width="250">
+
+                                                 <img src="https://postimage.me/images/2025/09/05/download-3.jpeg" alt="" height="150" width="250">                                                                                           
+
+                        
+
+      
+
+    </div>
+
+  </section>
+
+  <!-- ===== Contact ===== -->
+
+  <section id="contact" class="fade-in">
+
+    <h2>Contact Me</h2>
+
+    <p>Email: <a href="mailto: hariharancs11@gmail.com">hariharancs11@gmail.com</a></p>
+
+    <p>LinkedIn: <a href="#">linkedin.com/in/HARIHARAN .G</a></p>
+
+  </section>
+
+  <!-- ===== Footer ===== -->
+
+  <footer>
+
+    <p>© 2025 G. HARIHARAN | All Rights Reserved</p>
+
+  </footer>
+
+  <!-- ===== JavaScript for Animation ===== -->
+
+  <script>
+
+    const sections = document.querySelectorAll('.fade-in');
+
+    window.addEventListener('scroll', () => {
+
+      sections.forEach(sec => {
+
+        const position = sec.getBoundingClientRect().top;
+
+        if(position < window.innerHeight - 100) {
+
+          sec.classList.add('visible');
+
+        }
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html>
